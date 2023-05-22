@@ -31,7 +31,7 @@ I used a Kanban provided by App Academy which was handy in sticking to the requi
 
 
 ## Is there something you would have done differently if you were to do it over again?
-I made the mistake of not going over the project documentation and resources which made a pay a heavy price by the second day. I went back and watched all the demo videos and read the docs and attempted the project again which eased the process greatly. 
+I made the mistake of not going over the project documentation and resources which made me pay a heavy price by the second day. I went back and watched all the demo videos and read the docs and attempted the project again which eased the process greatly. 
 
 
 ## Is there something you would like to have done but didn't have the time to do? How would you have approached that feature or task?
