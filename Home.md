@@ -9,7 +9,7 @@
 
 
 ## Was there something that you really struggled with and had to come up with a creative solution for?
- The main struggle that I faced was for adding pagination (limit and offset). It took me about two days to find a working solution. The way I had coded the route and the requirements made it challenging to add page limit. I did a lot of lot of research and in the process learnt some content that was outside of our curriculum but necessary to be a developer.
+ The main struggle that I faced was for adding pagination (limit and offset). It took me about two days to find a working solution. The way I had coded the route and the requirements made it challenging to add page limit. I did a lot of research and in the process learnt some content that was outside of our curriculum but necessary to be a developer.
 
 
 
